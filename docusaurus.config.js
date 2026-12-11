@@ -8,7 +8,7 @@ const config = {
   favicon: 'img/favicon.ico',
   future: { v4: true },
   url: 'https://hoai2k5.github.io',
-  baseUrl: '/',
+  baseUrl: '/eraweb4-affiliate-docs/',
   organizationName: 'hoai2k5',
   projectName: 'eraweb4-affiliate-docs',
   onBrokenLinks: 'throw',
